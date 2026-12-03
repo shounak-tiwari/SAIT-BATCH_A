@@ -1,0 +1,6 @@
+Object Oriented Programming (OOPs) : it is kind of Programming paradigm which is based in a class and Object its idea is provide application level security, reusebility and efficient programming 
+
+class is template consists from methods and attributes it allocate the memory for the Objects it work like as blue print in python class is define througth the class keywords make sure its anme is written in parscal case conventions 
+
+
+it is deploy by alan kay in 1967  
